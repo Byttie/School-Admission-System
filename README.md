@@ -33,7 +33,9 @@ Stop and delete all data:
 |---|---|---|---|
 | `ConnectionStrings__Default` | backend | set in `docker-compose.yml` | PostgreSQL connection |
 | `HOLD_DURATION_SECONDS` | backend | `600` | How long a seat stays on hold |
-| `API_URL` | frontend | `http://localhost:8080` | Backend URL used by the browser |
+| `API_URL` | frontend | `/api` | Backend URL used by the browser; nginx forwards `/api` to the backend |
+| `FRONTEND_PORT` | frontend | `3000` | Host port for the frontend (`80` on EC2) |
+| `DB_PASSWORD` | db, backend | `postgres` | PostgreSQL password; only applied when the database volume is first created |
 
 To try a shorter hold time:
 
